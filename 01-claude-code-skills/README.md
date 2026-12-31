@@ -1,4 +1,4 @@
-# 20 Claude Code skills for solopreneurs
+# 20 Claude Code Skills for Small Businesses
 
 [All collections](../) · [Research](#research) · [Writing](#writing) · [Launch](#launch) · [Client work](#client-work) · [Operations](#operations)
 
@@ -12,7 +12,7 @@ If you have ten customer emails and no idea what to build next, try **1**. If pe
 3. Replace sample inputs with redacted copies. Review proposed changes before allowing file edits, network access or external actions. See the [Claude Code skills guide](https://code.claude.com/docs/en/skills) for setup options.
 
 **Selection and costs**
-We reviewed the published instructions for 20 skills from three collections. We prioritized recurring solo business tasks, distinct outputs and results you can check yourself. The numbers are for navigation. These are documentation-based picks without hands-on performance testing. The linked instructions are publicly readable. Claude Code usage may cost money. The examples assume you supply the inputs. Live research may need web access or paid data, document tools may require local packages, and browser testing requires Playwright.
+We reviewed the published instructions for 20 skills from three collections. We prioritized recurring small business tasks, distinct outputs and results you can check yourself. The numbers are for navigation. These are documentation-based picks without hands-on performance testing. The linked instructions are publicly readable. Claude Code usage may cost money. The examples assume you supply the inputs. Live research may need web access or paid data, document tools may require local packages, and browser testing requires Playwright.
 
 
 ## Research

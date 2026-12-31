@@ -1,6 +1,6 @@
-# Awesome AI Skills for Solopreneurs
+# AI Skills for Small Businesses
 
-A field guide for people running a business on their own. Find a task, open the original resource and try it on a small piece of your work.
+A practical guide for small business owners and startup founders. Choose a task, try the prompt on a small sample and check the result before using it in your business.
 
 **[Explore 20 Claude Code skills](01-claude-code-skills/)** · [Signal Drift newsletter](https://signaldrifts.substack.com/)
 
@@ -19,6 +19,6 @@ A field guide for people running a business on their own. Find a task, open the 
 
 ## How we choose
 
-We look for recurring tasks a solo business owner can handle with a small sample of their own work. Each pick links to its author, includes a prompt and points out something to check before using the result. We distinguish documentation reviews from hands-on tests.
+We look for recurring tasks such as comparing prices, following up with clients and organizing invoices. Each entry links to the original source and explains what to check. We distinguish documentation reviews from hands-on tests.
 
-Have a suggestion? [Open an issue](https://github.com/Signal-Drifts/awesome-ai-skills-for-solopreneurs/issues/new) with the original link, the task you tried and one limitation you found. Leave out private data.
+Have a suggestion? [Open an issue](https://github.com/Signal-Drifts/ai-skills-for-small-businesses/issues/new) with the original link, the task you tried and one limitation you found. Leave out private data.
